@@ -22,7 +22,7 @@ Immunisation aims to protect a fund from a shortfall when interest rates change 
 
 ### 2.3 Immunisation in practice 
 
-With two zero-coupon bonds, use the first two conditions to set up two equations and solve for the two maturity payments. Then check the convexity condition separatel. If both bond maturities are shorter than the liability’s duration, a portfolio wiht positive holdings cannot match that duration.
+With two zero-coupon bonds, use the first two conditions to set up two equations and solve for the two maturity payments. Then check the convexity condition separately. If both bond maturities are shorter than the liability’s duration, a portfolio wiht positive holdings cannot match that duration.
 
 
 
