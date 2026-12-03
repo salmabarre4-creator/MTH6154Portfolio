@@ -22,7 +22,13 @@ Immunisation aims to protect a fund from a shortfall when interest rates change 
 
 ### 2.3 Immunisation in practice 
 
-With two zero-coupon bonds, use the first two conditions to set up two equations and solve for the two maturity payments. Then check the convexity condition separately. If both bond maturities are shorter than the liability’s duration, a portfolio wiht positive holdings cannot match that duration.
+With two zero-coupon bonds, use the first two conditions to set up two equations and solve for the two maturity payments. Then check the convexity condition separately. If both bond maturities are shorter than the liability’s duration, a portfolio with positive holdings cannot match that duration.
+
+### Continuous versus yearly compounding 
+
+With **continuous compounding**, discount a payment at a time $t$ by $e^{-rt}$.In this case, effective duration equals duration: $\nu = \tau$.
+
+With **yearly compounding**, discount by $(1+r)^{-t}$. Effective duration is $\nu = \frac{\tau}{1+r}$. The same three immunisation conditions apply. 
 
 
 
