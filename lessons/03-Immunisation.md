@@ -20,11 +20,11 @@ Immunisation aims to protect a fund from a shortfall when interest rates change 
 
 1. **Match present value:** The assets and liabilities have the same present value, so the starting surplus is zero
 
-   $$V_A(r_0) = V_L(r_0)$$
+$$V_A(r_0) = V_L(r_0)$$
 
 3. **Match effective durations:** The two present values have the same slope at the starting rate because their present values and effective durations are equal
 
-   $$nu_A(r_0) = \nu_L(r_0)$$
+$$nu_A(r_0) = \nu_L(r_0)$$
 
 5. **Give the assets greater convexity:** The surplus curves upwards around the starting route. That makes the starting surplus a local minimum, so a sufficiently small rise or fall in the rate gives a positive surplus.
 
