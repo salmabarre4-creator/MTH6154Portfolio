@@ -66,6 +66,8 @@ $$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {7}^{2}) = 17$$
 
 $${3}^{2} = 9$$ 
 
+Yes, the bonds have higher convexity because 17 > 9. All three conditions are met, so the charity is protected against small interest rate changes around 5%. 
+
 
 
 
