@@ -80,6 +80,10 @@ The general formulas are:
 
 - **Duration:** $\tau=\dfrac{\sum_i t_iC_i e^{-rt_i}}{V}$
 
+- **Effective duration:** $\nu=\tau$ under continuous compounding
+
+- ** 
+
 **a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3. 
 
 
