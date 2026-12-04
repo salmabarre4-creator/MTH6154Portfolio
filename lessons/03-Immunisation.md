@@ -69,6 +69,12 @@ $${3}^{2} = 9$$
 Yes, the bonds have higher convexity because 17 > 9. All three conditions are met, so the charity is protected against small interest rate changes around 5%. 
 
 
+## Solved Excerises:
+
+### Excersise 2 - Present value, Duration and Convexity 
+
+#### a) Investment cash flows 
+
 
 
 
