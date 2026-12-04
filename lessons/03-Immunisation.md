@@ -102,8 +102,14 @@ $$V=1000e^{-0.04(2)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
 
 **Duration:**
 
-$$\tau= \dfrac{2(1000)e^{-0.04(2)}+3(500)e^{-0.04(3)}}{V}\approx 2.3245\text {years}^2$$
+$$\tau= \dfrac{2(1000)e^{-0.04(2)}+3(500)e^{-0.04(3)}}{V}\approx 2.3245\text {years}$$
 
+**Effective duration:** 
+
+$$\nu= \tau\ approx 23245\text {years}$$
+
+**Convexity:**
+$c=\dfrac{2^2(1000)e^{-0.04(2)} + 3^2(500)e^{-0.04(3)}}{Vapprox 5.6225\text {years}^2$$
 
 
 
