@@ -109,7 +109,7 @@ $$\tau= \dfrac{2(1000)e^{-0.04(2)}+3(500)e^{-0.04(3)}}{V}\approx 2.3245\text {ye
 $$\nu= \tau\ approx 23245\text {years}$$
 
 **Convexity:**
-$c=\dfrac{2^2(1000)e^{-0.04(2)} + 3^2(500)e^{-0.04(3)}}{V}approx 5.6225\text {years}^2$$
+$c=\dfrac{2^2(1000)e^{-0.04(2)} + 3^2(500)e^{-0.04(3)}}{V}\approx 5.6225\text {years}^2$$
 
 
 
