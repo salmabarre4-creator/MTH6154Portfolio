@@ -126,6 +126,10 @@ $$\tau=\dfrac{3(1500)e^{-0.04(3)}+4(1500)e^{-0.04(4)}}{V}\approx 3.4900\text {ye
 
 $$\nu=\tau\approx 3.4900\text {years}$$
 
+**Convexity:** 
+
+$$c=\dfrac{3^2(1500)e^{-0.04(3)}+4^2(1500)e^{-0.04(4)}}{V}\approx 12.4300\text{years}^2$$
+
 
 
 
