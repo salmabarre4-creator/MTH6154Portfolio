@@ -92,7 +92,7 @@ The general formulas are:
 
 - **Effective duration:** $\nu=\tau$ under continuous compounding
 
-- ** 
+- **Convexity** $c=\dfrac{\sum_i t_i2C_i e^{-rt_i}}{V}$
 
 **a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3. 
 
