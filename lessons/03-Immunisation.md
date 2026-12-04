@@ -22,11 +22,11 @@ Immunisation aims to protect a fund from a shortfall when interest rates change 
 
 $$V_A(r_0) = V_L(r_0)$$
 
-3. **Match effective durations:** The two present values have the same slope at the starting rate because their present values and effective durations are equal
+2. **Match effective durations:** The two present values have the same slope at the starting rate because their present values and effective durations are equal
 
 $$nu_A(r_0) = \nu_L(r_0)$$
 
-5. **Give the assets greater convexity:** The surplus curves upwards around the starting route. That makes the starting surplus a local minimum, so a sufficiently small rise or fall in the rate gives a positive surplus.
+3. **Give the assets greater convexity:** The surplus curves upwards around the starting route. That makes the starting surplus a local minimum, so a sufficiently small rise or fall in the rate gives a positive surplus.
 
 $$c_A(r_0)>c_L(r_0)$$
 
@@ -86,19 +86,19 @@ Yes, the bonds have higher convexity because 17 > 9. All three conditions are me
 The annual interest rate is $4%$, compounded continuously. Calculate the **present value, duration, effective duration and convexity** for each set of cash flows. 
 
 The general formulas are: 
-- **Present value:** $V = \sum_i C_i e^{-rt_i}$
+- **Present value:** $$V = \sum_i C_i e^{-rt_i}$$
 
-- **Duration:** $\tau=\dfrac{\sum_i t_iC_i e^{-rt_i}}{V}$
+- **Duration:** $$\tau=\dfrac{\sum_i t_iC_i e^{-rt_i}}{V}$$
 
-- **Effective duration:** $\nu=\tau$ under continuous compounding
+- **Effective duration:** $$\nu=\tau$$ under continuous compounding
 
-- **Convexity** $c=\dfrac{\sum_i t_i2C_i e^{-rt_i}}{V}$
+- **Convexity** $$c=\dfrac{\sum_i t_i2C_i e^{-rt_i}}{V}$$
 
-**a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3. 
+**a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3
 
+** Present value: **
 
-
-
+$$V=1000e^{-0.04(2)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
 
 
 
