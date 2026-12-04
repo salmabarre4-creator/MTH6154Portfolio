@@ -140,6 +140,9 @@ All amounts are in £ millions. The rate is $r=0.07$, compounded continously. Th
 
 **Match present value:** 
 
+$V_A=V_L$
+
+
 $Pe^{-0.07(25}+Q=20e^{0.07(10)}+40e^{-0.07(15)}\approx 23.9292$$
 
 The cash $Q$ is already held today, so it present value is $Q$.
