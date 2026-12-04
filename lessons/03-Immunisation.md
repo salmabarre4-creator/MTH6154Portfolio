@@ -60,7 +60,11 @@ Present value and duration already match; for the final check, us the same weigh
 
 ### bonds:
 
-$$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {7}^{2})$$
+$$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {7}^{2}) = 17$$
+
+### Payment owed: 
+
+$${3}^{2} = 9$$ 
 
 
 
