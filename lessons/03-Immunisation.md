@@ -60,7 +60,7 @@ Present value and duration already match; for the final check, us the same weigh
 
 ### bonds:
 
-$$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {\sqr{7}})$$
+$$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {7}^{2})$$
 
 
 
