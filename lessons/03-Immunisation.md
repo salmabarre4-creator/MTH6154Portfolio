@@ -112,10 +112,22 @@ $$\nu= \tau\ approx 23245\text {years}$$
 
 $c=\dfrac{2^2(1000)e^{-0.04(2)} + 3^2(500)e^{-0.04(3)}}{V}\approx 5.6225\text {years}^2$
 
-### b) Laibility of £1,500 in each of years 3 and year 4 
+### b) Liability of £1,500 in each of years 3 and year 4 
 
+**Present value:** 
 
 $$V=1500e^{-0.04(3)}+1500e^{-0.04(4)}\approx \text{£}2{,}608.60$$
+
+**Duration:** 
+
+$$\tau=\dfrac{3(1500)e^{-0.04(3)}+4(1500)e^{-0.04(4)}}{V}\approx 3.4900\text {years}$$
+
+**Effective duration:** 
+
+$$\nu=\tau\approx 3.4900\text {years}$$
+
+
+
 
 
 
