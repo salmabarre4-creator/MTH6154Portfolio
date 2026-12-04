@@ -77,7 +77,8 @@ The annual interest rate is $4%$, compounded continuously. Calculate the **prese
 
 The general formulas are: 
 - **Present value:** $V = \sum_i C_i e^{-rt_i}$
--**Duration:** $\tau=\dfrac{\sum_i t_iC_i e^{-rt_i}}{V}$
+
+- **Duration:** $\tau=\dfrac{\sum_i t_iC_i e^{-rt_i}}{V}$
 
 **a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3. 
 
