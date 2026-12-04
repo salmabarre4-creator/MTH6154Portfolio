@@ -52,7 +52,26 @@ $$I_1 = w{V_L}= {\frac{2}3}(25,821.24) = 17,214.16$$
 
 $$I_2 = (1-w){V_L} = {\frac{1}{3}}(25,821.24)= 8,607.08$$
 
-Therefore, the charity should invest £17,214.16 
+Therefore, the charity should invest £17,214.16 in the 1 year bond and £8,607.08 in the 7 year bond.
+
+b) Does it achieve Redington immunisation? 
+
+Present value and duration already match; for the final check, us the same weights and square the years to calculate convexity: 
+
+### bonds:
+
+$$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {\sqr{7}})$$
+
+
+
+
+
+
+
+
+
+
+
 
 
 
