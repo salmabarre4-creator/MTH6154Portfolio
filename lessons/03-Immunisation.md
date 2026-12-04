@@ -36,9 +36,11 @@ A charity needs £30,000 in 3 years. It can invest in a 1 year bond and a 7 year
 
 a) How much should it invest in each bond? 
 
-$$Vl = Ce^{-rt}$$
+$$V_l = Ce^{-rt}$$
 
-$$Vl = 30,000e^{-{0.05}{3}} = 25,821.24$$
+$$V_l = 30,000e^{-{0.05}{3}} = 25,821.24$$
+
+$$\tau_A = wt_1 + (1-w)t_2 = \tau_L$$ 
 
 
 
