@@ -96,9 +96,17 @@ The general formulas are:
 
 **a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3
 
-** Present value: **
+**Present value:**
 
 $$V=1000e^{-0.04(2)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
+
+**Duration:**
+
+$$\tau= \dfrac{2(1000)e^{-0.04(2)}+3(500)e^{-0.04(3)}}{V}\approx 2.3245\text {years}^2$$
+
+
+
+
 
 
 
