@@ -56,9 +56,9 @@ Therefore, the charity should invest £17,214.16 in the 1 year bond and £8,607.
 
 b) Does it achieve Redington immunisation? 
 
-Present value and duration already match; for the final check, us the same weights and square the years to calculate convexity: 
+Present value and duration already match; for the final check, use the same weights and square the years to calculate convexity: 
 
-### bonds:
+### Bonds:
 
 $$({\frac{2}{3}} * 1) + ({\frac{1}{3}} * {7}^{2}) = 17$$
 
