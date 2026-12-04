@@ -73,7 +73,15 @@ Yes, the bonds have higher convexity because 17 > 9. All three conditions are me
 
 ### Excersise 2 - Present value, Duration and Convexity 
 
-#### a) Investment cash flows 
+The annual interest rate is $4%$, compounded continuously. Calculate the **present value, duration, effective duration and convexity** for each set of cash flows. 
+
+The general formulas are: 
+- **Present value:** $V = \sum_i C_i e^{-rt_i}$
+
+
+**a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3. 
+
+
 
 
 
