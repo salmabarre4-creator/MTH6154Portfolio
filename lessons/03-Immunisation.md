@@ -30,5 +30,16 @@ With **continuous compounding**, discount a payment at a time $t$ by $e^{-rt}$.I
 
 With **yearly compounding**, discount by $(1+r)^{-t}$. Effective duration is $\nu = \frac{\tau}{1+r}$. The same three immunisation conditions apply. 
 
+## Own example
+
+A charity needs £30,000 in 3 years. It can invest in a 1 year bond and a 7 year bond. The interest rate is 5%, compounded continuously.
+
+a) How much should it invest in each bond? 
+
+$$Vl = Ce^{-rt}$$
+
+$$Vl = 30,000e^{-{0.05}{3}} = 25,821.24$$
+
+
 
 
