@@ -184,7 +184,11 @@ Since $323.1194>173.1194$$ the assists have a greater convexity. All three Redin
 With cash today and a 5 year bond, the assets duration is a weighted average of 0 and 5 years, so it can be at most 5 years. The liability duration is a weighted average of 10 and 15 years and it approximately 12.9248 years. The duration do not match, so first order immunisations is impossible. 
 
 
+## Excel Spreadsheet 
 
+[Download the duration and convexity calculator](../spreadsheets/03-Immunisation.xslx)
+
+This spreadsheet calculates the present value, duration, effective duration and convexity of two payments under continuous compounding. Change the interest rate, payment years or payment amounts to see how the results update. 
 
 
 
