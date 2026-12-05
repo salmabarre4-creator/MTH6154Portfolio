@@ -165,7 +165,7 @@ $$Q=V_L-Pe^{-0.07(25)}\approx 11.5580$$
 The fund needs a bond paying £71.19 million in year 25 and £11.56 million in the bank today.
 
 ### b) Check Redington immunisation 
-Present value and duration already match. Th Edina’s condition is $$ c_A>c_L$$.
+Present value and duration already match. The final condition is $$c_A>c_L$$.
 
 **Asset convexity:**
 
