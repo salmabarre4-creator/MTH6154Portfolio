@@ -155,7 +155,7 @@ $$\frac{25Pe^{-0.07(25)}+0Q}{V_A}=\frac{10(20)e^{0.07(10)}+15(40)e^{-0.07(15)}}{
 
 $$25Pe^{-0.07(25)}=10(20)e^{-0.07(10)}+15(40)e^{-0.07(15)}$$
 
-**Solve for P, then substitute to find Q**
+**Solve for P, then substitute to find Q:**
 
 $$P=\frac{10(20)e^{-0.07(10)}+15(40)e^{-0.07(15)}}{25e^{-0.07(25)}}\approx 71.1913$$
 
@@ -164,10 +164,24 @@ $$Q=V_L-Pe^{-0.07(25)}\approx 11.5580$$
 
 The fund needs a bond paying £71.19 million in year 25 and £11.56 million in the bank today.
 
+### b) Check Redington immunisation 
+Present value and duration already match. Th Edina’s condition is $$ c_A>c_L$$.
+
+**Asset convexity:**
+
+$$c_A=\frac{25^2P^{-0.07(25)}+0^2Q}{V_A}\approx 323.1194 {years}^2$$
+
+**Liabiity convexity:**
+
+$$c_L=\frac{10^2(20)e^{-0.07(10)}+15^2(40)e^{-0.07(15)}}{V_L}\approx 173.1194 {years}^2$$
 
 
+Since $323.1194>173.1194$$ the assists have a greater convexity. All three Redington inductions are satisfied at 7%.
 
 
+### c) Explain why a 5 year old bond would fail 
+
+With cash today and a 5 year bond, the assets duration is a weighted average of 0 and 5 years, so it can be at most 5 years. The liability duration is a weighted average of 10 and 15 years and it approximately 12.9248 years. The duration do not match, so first order immunisations is impossible. 
 
 
 
