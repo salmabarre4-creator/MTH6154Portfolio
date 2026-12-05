@@ -186,7 +186,7 @@ With cash today and a 5 year bond, the assets duration is a weighted average of 
 
 ## Excel Spreadsheet 
 
-[Download the duration and convexity calculator](../spreadsheets/03-Immunisation.xslx)
+[Download the duration and convexity calculator](../spreadsheets/03%20Immunisation.xslx)
 
 This spreadsheet calculates the present value, duration, effective duration and convexity of two payments under continuous compounding. Change the interest rate, payment years or payment amounts to see how the results update. 
 
