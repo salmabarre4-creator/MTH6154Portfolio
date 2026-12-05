@@ -136,7 +136,7 @@ $$c=\dfrac{3^2(1500)e^{-0.04(3)}+4^2(1500)e^{-0.04(4)}}{V}\approx 12.4300\text{y
 All amounts are in £ millions. The rate is $r=0.07$, compounded continously. The funds owes £2 million in year 10 and £40 million in year 15. It holds $Q$ million in the bank today and a zero coupon bond that pays $P$ million in year 25. 
 
 
-###a) Find P and Q for the first order immunisation 
+### a) Find P and Q for the first order immunisation 
 
 **Match present value:** 
 
@@ -145,6 +145,14 @@ $V_A=V_L$
 $Pe^{-0.07(25}+Q=20e^{0.07(10)}+40e^{-0.07(15)}\approx 23.9292$$
 
 The cash $Q$ is already held today, so it present value is $Q$.
+
+**Match durations:** 
+
+$$\tau_A=\tau_L$$
+
+$$\frac{25Pe^{-0.07(25)}+0Q}{V_A}=\frac{10(20)e^{0.07(10)}+15(40)e^{-0.07(15)}}{V_L}$$
+
+
 
 
 
