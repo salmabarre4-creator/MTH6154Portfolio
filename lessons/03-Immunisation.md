@@ -153,6 +153,16 @@ $$\tau_A=\tau_L$$
 $$\frac{25Pe^{-0.07(25)}+0Q}{V_A}=\frac{10(20)e^{0.07(10)}+15(40)e^{-0.07(15)}}{V_L}$$
 
 
+$$25Pe^{-0.07(25)}=10(20)e^{-0.07(10)}+15(40)e^{-0.07(15)}$$
+
+**Solve for P, then substitute to find Q**
+
+$$P=\frac{10(20)e^{-0.07(10)}+15(40)e^{-0.07(15)}}{25e^{-0.07(25)}}\approx 71.1913$$
+
+
+$$Q=V_L-Pe^{-0.07(25)}\approx 11.5580$$
+
+The fund needs a bond paying £71.19 million in year 25 and £11.56 million in the bank today.
 
 
 
