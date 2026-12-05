@@ -159,6 +159,8 @@ Company A is preferable under annual compounding, whereas Company B offers a sli
 
 ## Interactive spreadsheet 
 
+[Download the Present value calculator](../spreadsheets/02-PresentVaue.xlsx)
+
 The spreadsheet compares the present value of two job offers using annual and continuous compounding. Users can adjust the interest rate, salaries and signing bonus to explore how changes in cash flows and discount rates influence the value of each offer.
 
 
