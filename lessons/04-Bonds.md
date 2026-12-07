@@ -113,3 +113,10 @@ $$PV=1\times D(T)=D(T)$$
 
 
 Therefore, the discount factor is equal to the current price of a zero coupon bond paying £1 at a maturity. Both represent the value today of £1 received in the future.
+
+
+## Spreadsheet
+
+[Download the Bond Price Calculator](…/spreadsheets/04-Bonds.xlsx)
+
+This interactive spreadsheet calculates the fair price of a bond based on its face value, coupon, maturity, payment frequency and market yield. The inputs can be adjusted to explore how changes in the market yield affect bond prices and determine whether a bond trades at a premium, discount or at par. This demonstrates the inverse relationship between bond prices and yields.
