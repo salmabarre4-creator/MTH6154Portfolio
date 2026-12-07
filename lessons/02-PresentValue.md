@@ -32,11 +32,11 @@ Annual: $D(T)=(1+r^(-T)$
 
 Continuous: $D(T)=e^{-rT}$
 
-Two cash-low streams are equivalent when their present values are equal. 
+Two cash-flow streams are equivalent when their present values are equal. 
 
 ## 1.5 Rates of Return 
 
-The rate of return measures investment probability.
+The rate of return measures investment profitability.
 
 $$R=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1$$
 
