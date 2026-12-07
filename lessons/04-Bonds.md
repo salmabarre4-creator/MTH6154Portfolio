@@ -60,3 +60,30 @@ $$PV=\frac{60}{1.05}+\frac{1060}{(1.05)^2}$$
 $$PV=£1018.59$$
 
 The bond trades at a premium of £18.59 above its face value.This is because the coupon rate of 6% exceeds the market interest rate of 5%, making its coupon payments more attractive to investors. 
+
+## Solved exercises 
+
+### Excersise 1- Cash flow stream 
+
+A 3-year bond has a face value of £200,000, pays semi-annual coupon at an annual rate of 6% and is redeemable at par.
+
+**Solution:**
+
+Since coupons are paid twice a year, the semi-annual coupon payment is:
+
+$$C-\frac{200000\times0.06}{2}=£6000$$
+
+The total number of coupon payments is:
+
+$$n=3\times2=6$$
+
+|Times (Years)|Cash Flow|
+|—————————————|————————-|
+| 0.5 | £6000 |
+| 1 | £6000 |
+| 1.5 | £6000 |
+| 2 | £6000 |
+| 2.5 | £6000 |
+| 3 | £206,000 |
+
+As the Bon is redeemable at par, the investor receives the full face value of £200,000 alongside the final coupon payment of £6000 at maturity.
