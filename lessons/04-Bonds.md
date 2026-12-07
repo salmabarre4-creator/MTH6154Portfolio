@@ -18,3 +18,17 @@ Where $RP$ is the redemption payment. For Sri-coupon bonds, $C=0$.
 
 The bond yield is the discount rate that equates the present value of future payments to the market price. As yields increase, bond prices decrease because future payments are discounted more heavily.
 
+### 3.2 Term Structure of Interest rates 
+
+Interest rates vary across maturities. Spot rates allow each payment to be discounted using its corresponding maturity:
+
+$$D(T)=\frac{1}{(1+s_T)^T}$$
+
+This represents the present value of £1 received at a time $T$.
+
+Forward rates determine the interest ate agreed today for a future investment period:  
+
+$$f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_!}}\right)^{\frac{1}{n_2-n_1}}-1$$
+
+
+Under the no-arbitrage principle, investing directly over a longer period must generate the same return as investing over shorter periods with rates secured today. Otherwise, a risk-free profit opportunity would arise.
