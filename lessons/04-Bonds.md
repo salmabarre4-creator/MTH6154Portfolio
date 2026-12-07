@@ -47,9 +47,9 @@ $$C=\frac{1000\times0.06}{!}=£60$$
 
 **Identify the cash flows:**
 
-*YEAR 1= £60**
+*YEAR 1= £60*
 
-*YEAR 2=£1060**
+*YEAR 2=£1060*
 
 The final payment includes both the coupon and repayment of the face value.
 
