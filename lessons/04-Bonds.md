@@ -71,14 +71,14 @@ A 3-year bond has a face value of £200,000, pays semi-annual coupons at an annu
 
 Since coupons are paid twice a year, the semi-annual coupon payment is:
 
-$$C\frac{200000\times0.06}{2}=£6000$$
+$$C=\frac{200000\times0.06}{2}=£6000$$
 
 The total number of coupon payments is:
 
 $$n=3\times2=6$$
 
 |Times (Years)|Cash Flow|
-|—————————————|————————-|
+|————-|——————-|
 | 0.5 | £6000|
 | 1 | £6000 |
 | 1.5 | £6000 |
