@@ -100,16 +100,16 @@ A zero coupon bond makes no intermediate coupon payments and only pays its redem
 
 The present value of a zero coupon bond with face value $P$, redeemable at par, is:
 
-$$PV=P\timesD(T)$$
+$$PV=P\times D(T)$$
 
 Where the discount factor is:
 
-$$D(T) =\frac{!}{(1+s_T)^T}$$
+$$D(T) =\frac{1}{(1+s_T)^T}$$
 
 
 For a zero coupon bond paying £1 at maturity:
 
-$$PV=1\timesD(T)=D(T)$$
+$$PV=1\times D(T)=D(T)$$
 
 
 Therefore, the discount factor is equal to the current price of a zero coupon bond paying £1 at a maturity. Both represent the value today of £1 received in the future.
