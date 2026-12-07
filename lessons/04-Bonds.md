@@ -59,4 +59,4 @@ $$PV=\frac{60}{1.05}+\frac{1060}{(1.05)^2}$$
 
 $$PV=£1018.59$$
 
-The bond trades at a premium of £18.59 above its face value.This is because th coupon rat f 6% exceeds the market interest rate of 5%, making its coupon payments more attractive to investors. 
+The bond trades at a premium of £18.59 above its face value.This is because the coupon rate of 6% exceeds the market interest rate of 5%, making its coupon payments more attractive to investors. 
