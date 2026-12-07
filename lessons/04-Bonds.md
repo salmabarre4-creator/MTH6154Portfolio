@@ -87,3 +87,29 @@ $$n=3\times2=6$$
 | 3 | £206,000 |
 
 As the bond is redeemable at par, the investor receives the full face value of £200,000 alongside the final coupon payment of £6000 at maturity.
+
+
+
+### Exercise 3- Zero coupon bonds and discount factors 
+
+What is the connection between a zero coupon bond and the discount factor?
+
+**Solution:**
+
+A zero coupon bond makes no intermediate coupon payments and only pays its redemption value at maturity.
+
+The present value of a zero coupon bond with face value $P$, redeemable at par, is:
+
+$$PV=P\timesD(T)$$
+
+Where the discount factor is:
+
+$$D(T) =\frac{!}{(1+s_T)^T}$$
+
+
+For a zero coupon bond paying £1 at maturity:
+
+$$PV=1\timesD(T)=D(T)$$
+
+
+Therefore, the discount factor is equal to the current price of a zero coupon bond paying £1 at a maturity. Both represent the value today of £1 received in the future.
