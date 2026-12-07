@@ -32,3 +32,31 @@ $$f_{n_1,n_2}=\left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_!}}\right)^{\frac{1}
 
 
 Under the no-arbitrage principle, investing directly over a longer period must generate the same return as investing over shorter periods with rates secured today. Otherwise, a risk-free profit opportunity would arise.
+
+## Worked example- Bond
+
+An investor is considering purchasing a 2-year bond with a face value of £1000 and annual coupon rate of 6%. The full face value is repaid at maturity. The annual effective market interest rate is 5%.
+
+Calculate the fair price of bond and determine whether it trades above or below its face value.
+
+### Solution:
+
+**Calculate the annual coupon payment**
+
+$$C=\frac{1000\times0.06}{!}=£60$$
+
+**Identify the cash flows:**
+
+YEAR 1= £60
+
+YEAR 2=£1060
+
+The final payment includes both the coupon and repayment of the face value.
+
+**Calculate the present value:**
+
+$$PV=\frac{60}{1.05}+\frac{1060}{(1.05)^2}$$
+
+$$PV=£1018.59$$
+
+The bond trades at a premium of £18.59 above its face value.This is because th coupon rat f 6% exceeds the market interest rate of 5%, making its coupon payments more attractive to investors. 
