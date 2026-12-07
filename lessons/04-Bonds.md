@@ -12,7 +12,7 @@ Where $P$ is the face value, $c$ is the annual coupon rate and $m$ is the annual
 
 The fair price of a bond paying annual coupons is the present value of its future cash flows:
 
-$$PV=\sum_{t=1}^{n}\frac{C}{(1+r)^t+\frac{RP}{(1+r)^n$$
+$$PV=\sum_{t=1}^{n}\frac{C}{(1+r)^t+\frac{RP}}{(1+r)}^n$$
 
 Where $RP$ is the redemption payment. For Sri-coupon bonds, $C=0$. 
 
