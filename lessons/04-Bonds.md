@@ -78,12 +78,20 @@ The total number of coupon payments is:
 $$n=3\times2=6$$
 
 |Times (Years)|Cash Flow|
+
 |—————————————|————————-|
+
 | 0.5 | £6000 |
+
 | 1 | £6000 |
+
 | 1.5 | £6000 |
+
 | 2 | £6000 |
+
 | 2.5 | £6000 |
+
 | 3 | £206,000 |
+
 
 As the Bon is redeemable at par, the investor receives the full face value of £200,000 alongside the final coupon payment of £6000 at maturity.
