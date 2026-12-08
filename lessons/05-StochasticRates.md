@@ -8,7 +8,7 @@ One random rate $R$ is chosen at the start and applies for the full investment. 
 
 $$E[A_n]=P\sum_k p_k(1+r_k)^n$$
 
-Using the average rate directly generally gives a lower result.To measure the spread of final balances, use $\mathrm{Var}(A_n)=E[A_n^2]-E[A_n]^$ and its square root for the standard deviation.
+Using the average rate directly generally gives a lower result.To measure the spread of final balances, use $\mathrm{Var}(A_n)=E[A_n^2]-E[A_n]^2$ and its square root for the standard deviation.
 
 For a positive rate, the time to double is $$T=\ln(2)/\ln(1+R)$$. Calculate the doubling time for each possible rate, then take the probability-weighted average to find $$E[T]$$.
 
