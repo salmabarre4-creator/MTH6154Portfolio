@@ -105,3 +105,11 @@ $$E[e^R]=0.3e^{0.03}+0.7e^{0.035}\approx 1.034070$$
 **d) Why the answers differ?**
 
 In (b), I average the rates first and then apply the xponential. In (c), I apply the exponential to each rate first and then average the resulting growth factors. Since the exponential is strictly convex and the rate can take two different values, $E[e^R]>e^{E[R]}$. The difference is small, so I kept six decimal places to show it.
+
+
+
+## Interactive Spreadsheet 
+
+[Download the Laptop savings simulation](../spreadsheets/05-StochasticRates.xlsx)
+
+This spreadsheet simulates 20 possible outcomes for my laptop savings example. It randomly picks an interest rate for each year, then calculates the average final balance and the percentage of trails that reach the savings target. You can change the deposits, interest rates, probability or target. With the original inputs, the exact chance of reaching £550 is 50%. The simulated percentage can vary each time Excel recalculates.
