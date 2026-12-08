@@ -26,7 +26,7 @@ $$E[A_n]=P(1+\mu)^N,\qquad\mathrm{Var}(A_n)=P^2\left(\big[(1+\mu)^2\big]^n-(1+\m
 
 Add the deposit $P_i$ at the start of the year, then apply that year’s interest. Starting with $A_=0$,
 
-$$A_{i+1}=(A_i+P_i)(1+R_i),\quadE[A_{i+1}]=(E[A_i]+P_i)(1+\mu)$$.
+$$A_{i+1}=(A_i+P_i)(1+R_i),\ quadE[A_{i+1}]=(E[A_i]+P_i)(1+\mu)$$.
 
 With equal deposits $P$ and a mean rate of zero, the expected balance after $n$ years is $nP$.
 
