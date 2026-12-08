@@ -57,7 +57,7 @@ I apply the first years interest to £300, add the second deposit of £200, then
 $$A_2=(300(1+R_0)+200)(1+R_1)$$
 
 | Year 1 rate | Year 2 rate | Final balance |
-|- - | - -|- -|
+| --- | --- | --- |
 | 0% | 0% | £500 |
 | 0% | 10% | £550 |
 | 10% | 0% | £530 |
