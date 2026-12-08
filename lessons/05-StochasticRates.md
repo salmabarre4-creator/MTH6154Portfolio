@@ -44,6 +44,27 @@ Substract this probability from 1 to find the chance of exceeding tge target. To
 
 
 
+## Worked example:
 
+I deposit £300 at the start of year 1 and another £200 at the start of year 2. Each year, the account earns either 0% or 10% interest, with both rates equally likely. The rates are chosen independently. 
 
+What is the probability that i have **at least £550** at the end of year 2?
 
+## Solution: 
+
+I apply the first years interest to £300, add the second deposit of £200, then apply the second years interest. The final balance is 
+
+$$A_2=(300(1+R_0)+200)(1+R_1)$$
+
+| Year 1 rate | Year 2 rate | Final balance |
+|- - | - -|- -|
+| 0% | 0% | £500 |
+| 0% | 10% | £550 |
+| 10% | 0% | £530 |
+| 10% | 10% | £583 |
+
+Each rate combination has probability $0.5\times0.5=0.25$. The £550 and £583 balances both meet the target, so
+
+$$P(a_2\geq550)=0.25+0.25=0.50$$
+
+There is a **50% chance** I have enough for the laptop.
