@@ -68,3 +68,40 @@ Each rate combination has probability $0.5\times0.5=0.25$. The £550 and £583 b
 $$P(a_2\geq550)=0.25+0.25=0.50$$
 
 There is a **50% chance** I have enough for the laptop.
+
+
+## Solved Excersise 
+
+### Exercise 1- Value of a one year deposit 
+
+I deposit £P at the start of the year of the one year team. The annual rate is 3% with probability 0.3 and 3.5% with probability 0.7.
+
+**a) Continuous compounding** 
+
+The final balance is $Pe^{0.03}$ if the rate is 3% and $Pe^{0.035}$ if it is 3.5%. Taking the probability weighted average gives 
+
+$$ E[A]=0.3Pe^{0.03}+0.7Pe^{0.035}\approx 1.034070P$$
+
+**b) Effective annual rate** 
+
+The final balance is $$1.03P$$ if the rate is 3% and $$1.035P$$ if it is 3.5%. The expected balance is 
+
+$$E[A]=0.3(1.03P)+0.7(1.035P)=1.035P$$
+
+### Excersise 2- Comparing expected growth factors 
+
+**a) Expected interest rate**
+
+$$E[R]=0.3(0.03)+0.7(0.035)=0.0335=3.35\%$$
+
+**b) Growth factor using the expected rate**
+
+$$e^{E[R]}=e^{0.0335}\approx 1.034067$$
+
+**c) Expected growth factor**
+
+$$E[e^R]=0.3e^{0.03}+0.7e^{0.035}\approx 1.034070$$
+
+**d) Why the answers differ?**
+
+In (b), I average the rates first and then apply the xponential. In (c), I apply the exponential to each rate first and then average the resulting growth factors. Since the exponential is strictly convex and the rate can take two different values, $E[e^R]>e^{E[R]}$. The difference is small, so I kept six decimal places to show it.
