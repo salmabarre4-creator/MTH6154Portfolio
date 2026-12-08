@@ -69,15 +69,13 @@ $$A=5000(1+\frac{0.06}{12})^{36}$$ = 5983.40
 
 ## Solved exercises
 
-### Exercise 1: Compound interest 
-
-**Source:** Week 1 Tutorial, Exercise 1 
+### Exercise 1: Compound interest
 
 **Problem:** A £700 investment earns 3% nominal annual interest. Calculate its future value under different compounding frequencies. 
 
 **Solution:**
 
-## Part (A): Future value 
+### Part (A): Future value 
 
 **General compound interest formula:** 
 
@@ -102,7 +100,7 @@ $$A=700(1+\frac{0.03}{2})^{6}$$= 765.41
 $$A=700e^{0.03\times3}$$= 765.92
 
 
-## Part(b) - Effective Interest Rates 
+### Part(b) - Effective Interest Rates 
 
 Effective annual interest rates:
 
@@ -128,7 +126,7 @@ $$r_{\text{eff}}= e^{0003}-1= 0.030455 = 3.0455\%$$
 
 Continous compounding produces the highest effective annual interest rate whereas annual compounding produces the least. 
 
-## Part(c): Inflation adjusted interest rates 
+### Part(c): Inflation adjusted interest rates 
 
 Given an inflation rate of 2%, real interest rates formula 
 
@@ -152,7 +150,7 @@ $$r_\{text{real}}=\frac{e^{0.003}-1-0.02}{1.02}\approx 0.010250 = 1.0250\%$$
 
 All interest rates are positive meaning that investment purchasing power increases despite inflation.
 
-##Exercise 1(d)- Time required for investment growth
+## Exercise 1(d)- Time required for investment growth
 
 An initial investment of £700 earns 3% nominal interest rate compounded semi-annually. We calculate the time required for the balance to reach £1000.
 
@@ -180,9 +178,9 @@ Therefore, the investment reaches £1000 in approximately 12 years.
 
 
 
-**Source:** Week 1 Tutorial, Exercise 2 
+**Qeuestion 2:**
 
-**Question:** Assuming an inflation rate of 2%, determine the range of nominal interest rates for which the approximate real interest rate is accurate to within 0.001 percentage points. 
+ Assuming an inflation rate of 2%, determine the range of nominal interest rates for which the approximate real interest rate is accurate to within 0.001 percentage points. 
 
 **Solution:**
 
