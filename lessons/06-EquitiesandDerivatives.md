@@ -46,7 +46,7 @@ $$\text{Payoff}=\max(58-50,0)=\text{£}8$$
 
 After deducting the £4 premium, the investor makes a profit of:
 
-$$\text{Profit}=8-4=\tex{£}4$$
+$$\text{Profit}=8-4=\text{£}4$$
 
 ## Break-even share price
 
