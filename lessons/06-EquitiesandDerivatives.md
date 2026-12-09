@@ -54,3 +54,25 @@ To break even, the payoff must exactly cover the £4 premium. The share price mu
 
 $$\text{Break-even share price }=50+4\text{£}54$$
 
+
+## Solved Excersise 
+
+### Excersise 1- Forwards and options 
+
+**a) Forward contract:**
+
+A forward contract is an agreement to buy or sell an asset on a specified future date at a price agreed today. Both parties are obliged to complete the trade.
+
+**b) European call option:**
+
+A European call option gives the holder the right to buy the underlying asset at the strike price. The holder can exercise this right only on the expiry date.
+
+**c) American put option:**
+
+An American put option gives the holder they right to sell the underlying asset at the strike price and expiry date, put-call parity is 
+
+$$C_0+Ke^{-rT} = P_0+_0$$
+
+Here, $$C_0$$ and $$P_0$$ are today’s call and put prices, $$s_0$$ is today’s share price, $$K$$ is the strike price, $$r$$ is the Continously compounded risk-free interest rate, and $$T$$ is the time to expiry in years.
+
+The term $$Ke^{-rT}$$ is the present value of paying $$K$$ at expiry. Both sides have the same value at expiry, $$\max(S_T,K)$$, so they must cost the same today.
