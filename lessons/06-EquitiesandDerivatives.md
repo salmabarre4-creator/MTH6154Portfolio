@@ -69,7 +69,11 @@ A European call option gives the holder the right to buy the underlying asset at
 
 **c) American put option:**
 
-An American put option gives the holder they right to sell the underlying asset at the strike price and expiry date, put-call parity is 
+An American put option gives the holder they right to sell the underlying asset at the strike price. The holder can Excersise this right at any time up to and including the expiry date.
+
+### Excersise 3- Put-call parity 
+
+For a European call and put on the same non-dividend-paying share, with the same strike price and expiry date, put-call parity is 
 
 $$C_0+Ke^{-rT} = P_0+_0$$
 
