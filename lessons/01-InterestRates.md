@@ -34,10 +34,11 @@ $$P(t)= P(0)e^{\int_0^t r(u)\, du}$$
 $$\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\, du$$
 
 **1.3 Inflation**
+
 Inflation is the increase in the general price level, reducing purchasing power of money. Nominal interest rate is the rate without adjusting for inflation whereas real interest rates is adjusted.
 
 **Real interest rate:**
-$$r_{\mathrm{real}}=\frac{r-r_{\mathrm{inf}}}{1=r_{\mathrm{inf}}}$$
+$$r_{\mathrm{real}}=\frac{r-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}$$
 
 
 ## My example
@@ -79,7 +80,7 @@ $$A=5000(1+\frac{0.06}{12})^{36}$$ = 5983.40
 
 **General compound interest formula:** 
 
-$$A=P\left(+\frac{r}{m}\right)^{mt}$$
+$$A=P\left(1+\frac{r}{m}\right)^{mt}$$
 
 Where P = 700, r= 0.03, t = 3, and m is the number of compounding periods per year.
 
@@ -89,7 +90,7 @@ $$A=700(1+0.03)^3$$= 764.91
 
 **Monthly:**
 
-$$A=700(1+\frac{0.03}{12})^{36}$$= 765.89
+$$A=700(1+\frac{0.03}{12})^{36}$$= 765.84
 
 **Semi-annually:**
 
@@ -104,7 +105,7 @@ $$A=700e^{0.03\times3}$$= 765.92
 
 Effective annual interest rates:
 
-$$r_{\text{eff}} = \left(1+\frac{r}{n}\right)^{n-1}$$
+$$r_{\text{eff}} = \left(1+\frac{r}{n}\right)^{-1}$$
 
 Given a nominal interest rate of 3%:
 
@@ -180,7 +181,7 @@ Therefore, the investment reaches £1000 in approximately 12 years.
 
 **Qeuestion 2:**
 
- Assuming an inflation rate of 2%, determine the range of nominal interest rates for which the approximate real interest rate is accurate to within 0.001 percentage points. 
+ Assuming an inflation rate of 2%, determine the range of nominal interest rates for which the approximate real interest rate is accurate to within 0.01 percentage points. 
 
 **Solution:**
 
@@ -194,7 +195,7 @@ $$r_{\mathrm{real}}\approx r-i$$
 
 Given an inflation rate of i= 0.02, the required accuracy is:
 
-$$|r_{\mathrm{rea}}-(r=i)<0.0001$$
+$$|r_{\mathrm{rea}}-(r=i)<0.001$$
 
 Substituting the exact formula:
 
