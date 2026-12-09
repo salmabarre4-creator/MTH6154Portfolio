@@ -30,3 +30,27 @@ A **call option** gives the buyer the right to buy a share at the strike price $
 | Put | $$\max(K-S_T,0)$$ | $$S_T<K$$ |
 
 Ignoring interest on the premium, profit equals payoff minus the premium paid. 
+
+
+# Worked example - Buying a call option 
+
+An investor pays a premium of £4 per share for a call option with a strike price of £50. At expiry, the share price is £58. Find the payoff, profit and break-even share price. 
+
+## Payoff 
+
+The investor can buy the share for £50 when it is worth £58, so the payoff is: 
+
+$$\text{Payoff}=\max(58-50,0)=\text{£}8$$
+
+## Profit 
+
+After deducting the £4 premium, the investor makes a profit of:
+
+$$\text{Profit}=8-4=\tex{£}4$$
+
+## Break-even share price
+
+To break even, the payoff must exactly cover the £4 premium. The share price must therefore be £4 above the strike price:
+
+$$\text{Break-even share price }=50+4\text{£}54$$
+
