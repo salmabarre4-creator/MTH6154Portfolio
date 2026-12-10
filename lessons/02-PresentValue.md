@@ -28,15 +28,17 @@ $$PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
 **Discount factor:**
 
-Annual: $D(T)=(1+r^(-T)$
+Annual: $D(T)=(1+r^{-T}$
 
 Continuous: $D(T)=e^{-rT}$
 
-Two cash-flow streams are equivalent when their present values are equal. 
+Two cash-flow streams are equivalent when the present values are equal. 
 
 ## 1.5 Rates of Return 
 
 The rate of return measures investment profitability.
+
+**Annualised rate of return:**
 
 $$R=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1$$
 
@@ -51,7 +53,7 @@ $$P\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}$$
 
 ### Question:
 
-A student wants to save for a £5000 holiday in 4 years. A savings account offers an annual interest rare of 5%, compounded annually.
+A student wants to save for a £5000 holiday in 4 years. A savings account offers an annual interest rate of 5%, compounded annually.
 
 How much should the student invest today to have £5000 in 4 years?
 
@@ -95,7 +97,7 @@ $$x={\frac{2\pm\sqrt{52}}{8}}$$
 
 $$x=1.15139$$
 
-$$i=7.31%$$
+$$i=7.30%$$
 
 
 ## Week 2- Exercise 2: Comparing Present Values 
@@ -115,11 +117,11 @@ After graduation, you receive two job offers for three years,
 - £15,000 signing bonus immediately
 - £79,000 at the end of each of the three years
 
-Determine which company offers the better deal at an intersect rate of 3.75%, compounded:
+Determine which company offers the better deal at an interest rate of 3.75%, compounded:
 
 i) Annually 
 
-ii) Continously
+ii) Continuously
 
 ### Solution:
 
