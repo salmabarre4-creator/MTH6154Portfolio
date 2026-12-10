@@ -80,3 +80,12 @@ $$C_0+Ke^{-rT} = P_0+_0$$
 Here, $$C_0$$ and $$P_0$$ are today’s call and put prices, $$s_0$$ is today’s share price, $$K$$ is the strike price, $$r$$ is the Continously compounded risk-free interest rate, and $$T$$ is the time to expiry in years.
 
 The term $$Ke^{-rT}$$ is the present value of paying $$K$$ at expiry. Both sides have the same value at expiry, $$\max(S_T,K)$$, so they must cost the same today.
+
+
+## Interactive spreadsheet 
+
+[Download the Equity Valuation Calculator](../spreadsheets/06-EquityValuation.xlsx)
+
+The calculator uses the constant-growth dividend discount model to estimate the value of a share. Change the most recent dividend, required return or dividend growth rate in cells B3-B5 to see how the estimated price changes. 
+
+The comparison table shows that, with a £2.00 most recent dived and an 8% required return, increasing dividend growth from 2% to 4% raises the estimated share price from £34.00 to £52.00. The model required the growth rate to be below the required return. 
