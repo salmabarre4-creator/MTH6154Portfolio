@@ -5,15 +5,15 @@
 ## Summary
 **1.1 Interest Rates** 
 
-Interest is the money earned on savings or charged on loans. The principle P is the intial amount invested or borrowed. Interest rates could be compounded in different ways, which ultimately affects the accumulated value of an investment over time. The main formulas are presented below.
+Interest is the money earned on savings or charged on loans. The principal P is the intial amount invested or borrowed. Interest rates could be compounded in different ways, which ultimately affects the accumulated value of an investment over time. The main formulas are presented below.
 
 **Annual compounding:**
 
-$$P(1+r)^T$$
+$$P(1+r)^t$$
 
 **Compounding n times yearly:**
 
-$$P(1+\frac{r}{n})^{nT}$$
+$$P(1+\frac{r}{n})^{nt}$$
 
 **Effective annual interest rate:**
 
@@ -23,7 +23,7 @@ Where P is the principal, r is the annual interest rate, t is time in years and 
 
 **1.2 Variable Interest Rates**
 
-Interest rates do no aways remain constant and may change over time. A variable interest rate is represented by r(t).
+Interest rates do no always remain constant and may change over time. A variable interest rate is represented by r(t).
 
 **Accumulated value with a continuously varying interest rate is:**
 
@@ -35,7 +35,7 @@ $$\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\, du$$
 
 **1.3 Inflation**
 
-Inflation is the increase in the general price level, reducing purchasing power of money. Nominal interest rate is the rate without adjusting for inflation whereas real interest rates is adjusted.
+Inflation is the increase in the general price level, reducing the purchasing power of money. Nominal interest rate is the rate without adjusting for inflation whereas real interest rates is adjusted for inflation.
 
 **Real interest rate:**
 $$r_{\mathrm{real}}=\frac{r-r_{\mathrm{inf}}}{1+r_{\mathrm{inf}}}$$
@@ -51,13 +51,12 @@ Calculate the accumulated value if the interest is compounded:
 
 1.Annually
 
+
 2.Monthly 
 
 **Solution:**
 
 **1. Annual compounding**
-
-$$A=P(t)= P(0)e^{\int_0^t r(u)\, du}$$
 
 $$A = 5000(1.06)^{3} =5,955.08$$ 
 
@@ -65,7 +64,7 @@ $$A = 5000(1.06)^{3} =5,955.08$$
 
 $$A=P(1+\frac{r}{n})^{nT}$$
 
-$$A=5000(1+\frac{0.06}{12})^{36}$$ = 5983.40
+$$A=5000(1+\frac{0.06}{12})^{36} = 5983.40$$
 
 
 ## Solved exercises
@@ -105,17 +104,17 @@ $$A=700e^{0.03\times3}$$= 765.92
 
 Effective annual interest rates:
 
-$$r_{\text{eff}} = \left(1+\frac{r}{n}\right)^{-1}$$
+$$r_{\text{eff}} = \left(1+\frac{r}{n}\right)^{n-1}-1$$
 
 Given a nominal interest rate of 3%:
 
 **Compounded annually:**
 
-$$r_{\text{eff}} = (1+0.03)^1-1 =0.03 = 3%
+$$r_{\text{eff}} = (1+0.03)^1-1 =0.03 = 3%$$
 
 **Compounded monthly:**
 
-$$r_{\text{eff}}= (1+0.03)^1-1=3\% = 0.030416 = 3.0416\%$$
+$$r_{\text{eff}}= (1+0.03/12)^{12}-1 = 0.030416 = 3.0416\%$$
 
 **Compounded semi-annually:**
 
@@ -123,9 +122,9 @@ $$r_{\text{eff}} = \left(1+\frac{0.03}{2}\right)^2-1 = 0.030225 = 3.0225\%$$
 
 **Compounded continuously:**
 
-$$r_{\text{eff}}= e^{0003}-1= 0.030455 = 3.0455\%$$
+$$r_{\text{eff}}= e^{0.03}-1= 0.030455 = 3.0455\%$$
 
-Continous compounding produces the highest effective annual interest rate whereas annual compounding produces the least. 
+Continuous compounding produces the highest effective annual interest rate whereas annual compounding produces the lowest rate . 
 
 ### Part(c): Inflation adjusted interest rates 
 
@@ -135,7 +134,7 @@ $$r_{\text{real}}=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}$$
 
 **Compounded annually:**
 
-$$r_{\text{real}}=\frac{0.0-0.02}{1.02}= 0.009804 = 0.9804%$$
+$$r_{\text{real}}=\frac{0.03-0.02}{1.02}= 0.009804 = 0.9804%$$
 
 **Compounded monthly:**
 
@@ -147,7 +146,7 @@ $$r_{\text{real}}=\frac{0.030225-0.02}{1.02}\approx 0.010025= 1.0025%$$
 
 **Compounded continuously:**
 
-$$r_\{text{real}}=\frac{e^{0.003}-1-0.02}{1.02}\approx 0.010250 = 1.0250\%$$
+$$r_\{\text{real}}=\frac{e^{0.03}-1-0.02}{1.02}\approx 0.010250 = 1.0250\%$$
 
 All interest rates are positive meaning that investment purchasing power increases despite inflation.
 
@@ -163,7 +162,7 @@ Dividing by 700:
 
 $$\frac{1000}{700}=(1.015)^{2T}$$
 
-Taking natural logartims:
+Taking natural logarthims:
 
 $$\ln\left(\frac{1000}{700}\right)=2T\ln(1.015)$$
 
@@ -171,7 +170,7 @@ Rearranging:
 
 $$T=\frac{\ln(1000/700)}{2\ln(1.015)}$$
 
-$$T=\approx 11.98\text{years}$$
+$$T\approx 11.98\text{years}$$
 
 Therefore, the investment reaches £1000 in approximately 12 years. 
 
@@ -179,7 +178,7 @@ Therefore, the investment reaches £1000 in approximately 12 years.
 
 
 
-**Qeuestion 2:**
+**Question 2:**
 
  Assuming an inflation rate of 2%, determine the range of nominal interest rates for which the approximate real interest rate is accurate to within 0.01 percentage points. 
 
@@ -195,11 +194,11 @@ $$r_{\mathrm{real}}\approx r-i$$
 
 Given an inflation rate of i= 0.02, the required accuracy is:
 
-$$|r_{\mathrm{rea}}-(r=i)<0.001$$
+$$|r_{\mathrm{real}}-(r-i)<0.001$$
 
 Substituting the exact formula:
 
-$$\left|\frac{1+r}{1.02}-1-(r-0.02)\right|<00001$$
+$$\left|\frac{1+r}{1.02}-1-(r-0.02)\right|<0.0001$$
 
 $$\frac{0.02|0.02-r|}{1.02}<0.0001$$
 
