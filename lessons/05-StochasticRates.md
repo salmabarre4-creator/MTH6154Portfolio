@@ -1,5 +1,9 @@
 # Lesson 5- Stochastic Rates 
 
+[Back to contents](../README.md)
+
+## Lecture notes
+
 Future interest rates are often unknown when an investment begins. We model them as random variables to describe both the expected balance and how much it can vary.
 
 ## 4.1 A fixed interest rate model 
