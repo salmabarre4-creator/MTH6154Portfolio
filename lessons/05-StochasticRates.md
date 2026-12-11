@@ -71,7 +71,7 @@ Each rate combination has probability $0.5\times0.5=0.25$. The £550 and £583 b
 
 $$P(A_2\geq550)=0.25+0.25=0.50$$
 
-There is a **50% chance** that I have at least £500 at the end of year 2.
+There is a **50% chance** that I have at least £550 at the end of year 2.
 
 
 ## Solved Exercises
