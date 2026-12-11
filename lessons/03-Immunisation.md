@@ -81,9 +81,9 @@ $${3}^{2} = 9$$
 Yes, the bonds have higher convexity because 17 > 9. All three conditions are met, so the charity is protected against small interest rate changes around 5%. 
 
 
-## Solved Excerise:
+## Solved Excersises:
 
-### Excersise 2 - Present value, Duration and Convexity 
+### Exercise 2 - Present value, Duration and Convexity 
 
 The annual interest rate is $4%$, compounded continuously. Calculate the **present value, duration, effective duration and convexity** for each set of cash flows. 
 
@@ -135,7 +135,7 @@ $$c=\dfrac{3^2(1500)e^{-0.04(3)}+4^2(1500)e^{-0.04(4)}}{V}\approx 12.4300\text{y
 
 ## Excersise 3- Redington Immunisation 
 
-All amounts are in £ millions. The rate is $r=0.07$, compounded continuously. The funds owes £20 million in year 10 and £40 million in year 15. It holds $Q$ million in the bank today and a zero coupon bond that pays $P$ million in year 25. 
+All amounts are in £ millions. The rate is $r=0.07$, compounded continuously. The funds owes, £20 million in year 10 and £40 million in year 15. It holds $Q$ million in the bank today and a zero coupon bond that pays $P$ million in year 25. 
 
 
 ### a) Find P and Q for the first order immunisation 
@@ -181,7 +181,7 @@ $$c_L=\frac{10^2(20)e^{-0.07(10)}+15^2(40)e^{-0.07(15)}}{V_L}\approx 173.1194 {y
 Since $323.1194>173.1194$$ the assists have a greater convexity. All three Redington inductions are satisfied at 7%.
 
 
-### c) Explain why a 5 year old bond would fail 
+### c) Explain why a 5-year old bond would fail 
 
 With cash today and a 5 year bond, the assets duration is a weighted average of 0 and 5 years, so it can be at most 5 years. The liability duration is a weighted average of 10 and 15 years and it approximately 12.9248 years. The duration do not match, so first order immunisations is impossible. 
 
