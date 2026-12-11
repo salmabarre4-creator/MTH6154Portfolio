@@ -28,10 +28,10 @@ A forward contract fixes a price $$K$$ today for buying or selling an asset at a
 
 A **call option** gives the buyer the right to buy a share at the strike price $$K$$. A **put option** gives the buyer the right to sell at $$K$$. The buyer pays a premium for this right. 
 
-| option | buyer’s payoff at expiry | when it pays out |
-|- - -|- - -|- - -|
-| call | $\max(S_T-K,0)$  | $$S_T>K$$ |
-| Put | $$\max(K-S_T,0)$$ | $$S_T<K$$ |
+| Option | Buyer's payoff at expiry | When it pays out |
+| --- | --- | --- |
+| Call | $\max(S_T-K,0)$ | $S_T>K$ |
+| Put | $\max(K-S_T,0)$ | $S_T<K$ |
 
 Ignoring interest on the premium, profit equals payoff minus the premium paid. 
 
