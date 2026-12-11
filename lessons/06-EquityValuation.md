@@ -1,5 +1,9 @@
 # Lesson 6- Equities and their Derivatives 
 
+[Back to contents](../README.md)
+
+## Lecture notes 
+
 ## 4.3 Log-normal interest rates 
 
 A positive random variable is log-normal if its logarithm is normally distributed. For example, if the accumulation factor $$1+i$$ is modelled as log-normal, then $$\ln(1+i)$$ is normal.
