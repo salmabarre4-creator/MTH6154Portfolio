@@ -17,5 +17,5 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-I used ChatGPT for help writing mathematical notation in LaTeX for GitHub, including fractions, powers and subscripts. For the interactive excel spreadsheets, I also used ChatGPT for suggestions on the layout, cell references and formulas.
+I used ChatGPT for help writing mathematical notation in LaTeX for GitHub, including fractions, powers and subscripts. For the interactive Excel spreadsheets, I also used ChatGPT for suggestions on the layout, cell references and formulas.
 
