@@ -24,7 +24,7 @@ $$V_A(r_0) = V_L(r_0)$$
 
 2. **Match effective durations:** The two present values have the same slope at the starting rate because their present values and effective durations are equal
 
-$$nu_A(r_0) = \nu_L(r_0)$$
+$$\nu_A(r_0) = \nu_L(r_0)$$
 
 3. **Give the assets greater convexity:** The surplus curves upwards around the starting route. That makes the starting surplus a local minimum, so a sufficiently small rise or fall in the rate gives a positive surplus.
 
@@ -52,7 +52,7 @@ $$V_l = 30,000e^{-{0.05}{3}} = 25,821.24$$
 
 $$\tau_A = wt_1 + (1-w)t_2 = \tau_L$$ 
 
-$$w(1) + (1-w(7) = 3$$
+$$w(1) + (1-w(7)) = 3$$
 
 $$7-6w= 3$$
 
@@ -79,7 +79,7 @@ $${3}^{2} = 9$$
 Yes, the bonds have higher convexity because 17 > 9. All three conditions are met, so the charity is protected against small interest rate changes around 5%. 
 
 
-## Solved Excerises:
+## Solved Excerise:
 
 ### Excersise 2 - Present value, Duration and Convexity 
 
@@ -92,13 +92,13 @@ The general formulas are:
 
 - **Effective duration:** $$\nu=\tau$$ under continuous compounding
 
-- **Convexity** $$c=\dfrac{\sum_i t_i2C_i e^{-rt_i}}{V}$$
+- **Convexity** $$c=\dfrac{\sum_i t_i^2C_i e^{-rt_i}}{V}$$
 
 **a)** An investment pays £1,000 at the end of year 2 and £500 at the end of year 3
 
 **Present value:**
 
-$$V=1000e^{-0.04(2)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
+$$V=1000e^{-0.04(3)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
 
 **Duration:**
 
@@ -106,13 +106,13 @@ $$\tau= \dfrac{2(1000)e^{-0.04(2)}+3(500)e^{-0.04(3)}}{V}\approx 2.3245\text {ye
 
 **Effective duration:** 
 
-$$\nu= \tau\ approx 23245\text {years}$$
+$$\nu= \tau\ approx 2.3245\text {years}$$
 
 **Convexity:**
 
 $c=\dfrac{2^2(1000)e^{-0.04(2)} + 3^2(500)e^{-0.04(3)}}{V}\approx 5.6225\text {years}^2$
 
-### b) Liability of £1,500 in each of years 3 and year 4 
+### b) Liability of £1,500 in each in years 3 and year 4 
 
 **Present value:** 
 
@@ -133,7 +133,7 @@ $$c=\dfrac{3^2(1500)e^{-0.04(3)}+4^2(1500)e^{-0.04(4)}}{V}\approx 12.4300\text{y
 
 ## Excersise 3- Redington Immunisation 
 
-All amounts are in £ millions. The rate is $r=0.07$, compounded continously. The funds owes £2 million in year 10 and £40 million in year 15. It holds $Q$ million in the bank today and a zero coupon bond that pays $P$ million in year 25. 
+All amounts are in £ millions. The rate is $r=0.07$, compounded continuously. The funds owes £20 million in year 10 and £40 million in year 15. It holds $Q$ million in the bank today and a zero coupon bond that pays $P$ million in year 25. 
 
 
 ### a) Find P and Q for the first order immunisation 
@@ -142,7 +142,7 @@ All amounts are in £ millions. The rate is $r=0.07$, compounded continously. Th
 
 $V_A=V_L$
 
-$Pe^{-0.07(25}+Q=20e^{0.07(10)}+40e^{-0.07(15)}\approx 23.9292$$
+$Pe^{-0.07{25}+Q=20e^{0.07(10)}+40e^{-0.07(15)}\approx 23.9292$$
 
 The cash $Q$ is already held today, so it present value is $Q$.
 
@@ -169,7 +169,7 @@ Present value and duration already match. The final condition is $$c_A>c_L$$.
 
 **Asset convexity:**
 
-$$c_A=\frac{25^2P^{-0.07(25)}+0^2Q}{V_A}\approx 323.1194 {years}^2$$
+$$c_A=\frac{25^2Pe^{-0.07(25)}+0^2Q}{V_A}\approx 323.1194 {years}^2$$
 
 **Liabiity convexity:**
 
