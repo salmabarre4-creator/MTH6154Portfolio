@@ -104,7 +104,7 @@ $$A=700e^{0.03\times3}$$= 765.92
 
 Effective annual interest rates:
 
-$$r_{\mathrm{eff}} = \left(1+\frac{r}{n}\right)^{n-1}$$
+$$r_{\mathrm{eff}} = \left(1+\frac{r}{n}\right)^{n}-1$$
 
 Given a nominal interest rate of 3%:
 
