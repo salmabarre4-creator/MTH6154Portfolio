@@ -37,7 +37,7 @@ With equal deposits $P$ and a mean rate of zero, the expected balance after $n$ 
 
 ## 4.3 Log-normally distributed interest rates
 
-A positive variable $Y$ is log-normal if $lnY$ is normally distributed. If the annual growth factors $1+R_i$ are i.i.d. $\mathrm{LogNormal}(\mu,\sigma^2)$, taking logs turns their product into a sum. The total growth factor $S_n={/frac{A_n}{P}}$ is then $\mathrm{LogNormal}(n\mu,n\sigma^2)$.
+A positive variable $Y$ is log-normal if $lnY$ is normally distributed. If the annual growth factors $1+R_i$ are i.i.d. $\mathrm{LogNormal}(\mu,\sigma^2)$, taking logs turns their product into a sum. The total growth factor $S_n={\frac{A_n}{P}}$ is then $\mathrm{LogNormal}(n\mu,n\sigma^2)$.
 
 
 For a target balance $K>0$, use the standard normal CDF $\Phi$:
