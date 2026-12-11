@@ -194,7 +194,7 @@ $$r_{\mathrm{real}}\approx r-i$$
 
 Given an inflation rate of i= 0.02, the required accuracy is:
 
-$$|r_{\mathrm{real}}-(r-i)<0.001$$
+$$|r_{\mathrm{real}}-(r-i)<0.0001$$
 
 Substituting the exact formula:
 
