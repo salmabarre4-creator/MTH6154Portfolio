@@ -1,5 +1,7 @@
 # Lesson 3 - Immunisation of Assets and Liabilities 
 
+[Back to contents](../README.md)
+
 ## Lecture notes 
 
 ### 2.1 Measuring the effect of changing interest rates 
