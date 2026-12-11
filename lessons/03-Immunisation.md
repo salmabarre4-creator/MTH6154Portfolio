@@ -100,7 +100,7 @@ The general formulas are:
 
 **Present value:**
 
-$$V=1000e^{-0.004(3)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
+$$V=1000e^{-0.004(2)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
 
 **Duration:**
 
