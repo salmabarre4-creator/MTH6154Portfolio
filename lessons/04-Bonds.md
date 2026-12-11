@@ -119,6 +119,6 @@ Therefore, the discount factor is equal to the current price of a zero coupon bo
 
 ## Spreadsheet
 
-[Download the Bond Price Calculator](/spreadsheets/04-Bonds.xlsx)
+[Download the Bond Price Calculator](../spreadsheets/04-Bonds.xlsx)
 
 This interactive spreadsheet calculates the fair price of a bond based on its face value, coupon, maturity, payment frequency and market yield. The inputs can be adjusted to explore how changes in the market yield affect bond prices and determine whether a bond trades at a premium, at a discount or at par. This demonstrates the inverse relationship between bond prices and yields.
