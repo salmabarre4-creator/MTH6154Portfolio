@@ -24,7 +24,7 @@ The rate can change each year. Here we assume the annual rates are independent a
 
 A deposit $P$ grows by multiplying the yearly growth factors: $$A_n=P\prod_{i=0}^{n-1}(1+R_i)$$. Its expected value and variance are:
 
-$$E[A_n]=P(1+\mu)^n,\qquad\mathrm{Var}(A_n)=P^2\left(\big[(1+\mu)^2=\sigma^2\big]^n-(1+\mu)^{2n}\right)$$.
+$$E[A_n]=P(1+\mu)^n,\qquad\mathrm{Var}(A_n)=P^2\left(\big[(1+\mu)^2+\sigma^2\big]^n-(1+\mu)^{2n}\right)$$.
 
 ### 4.2.2 Regular deposits 
 
@@ -44,7 +44,7 @@ For a target balance $K>0$, use the standard normal CDF $\Phi$:
 
 $$\Pr(A_n\le K)=\Phi\left(\frac{\ln(K/P)-n\mu}{\sqrt{n}\sigma}\right)$$.
 
-Subtract this probability from 1 to find the chance of exceeding the target. To find a percentile, use $K_p=P\exp(n\mu+\sqrt{n}\sigma\,\Phi^{-1}(p))$, with $p=0.25$ for the lower quartile and $p=0.75$ for the upper quartile. 
+Subtract this probability from 1 to find the chance of exceeding the target. To find a percentile, use $K_p=P\exp(n\mu+\sqrt{n}\sigma\Phi^{-1}(p))$, with $p=0.25$ for the lower quartile and $p=0.75$ for the upper quartile. 
 
 
 
