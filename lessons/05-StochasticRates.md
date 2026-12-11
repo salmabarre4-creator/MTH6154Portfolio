@@ -74,7 +74,7 @@ $$P(A_2\geq550)=0.25+0.25=0.50$$
 There is a **50% chance** that I have at least £500 at the end of year 2.
 
 
-## Solved Excersises 
+## Solved Exercises
 
 ### Exercise 1- Value of a one year deposit 
 
@@ -92,7 +92,7 @@ The final balance is $$1.03P$$ if the rate is 3% and $$1.0335P$$ if it is 3.5%. 
 
 $$E[A]=0.3(1.03P)+0.7(1.035P)=1.035P$$
 
-### Excersise 2- Comparing expected growth factors 
+### Exercise 2- Comparing expected growth factors 
 
 **a) Expected interest rate**
 
