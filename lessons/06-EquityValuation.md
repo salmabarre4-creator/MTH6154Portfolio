@@ -59,9 +59,9 @@ To break even, the payoff must exactly cover the £4 premium. The share price mu
 $$\text{Break-even share price }=50+4\text{£}54$$
 
 
-## Solved Excersise 
+## Solved Exercises 
 
-### Excersise 1- Forwards and options 
+### Exercise 1- Forwards and options 
 
 **a) Forward contract:**
 
@@ -75,7 +75,7 @@ A European call option gives the holder the right to buy the underlying asset at
 
 An American put option gives the holder the right to sell the underlying asset at the strike price. The holder can exercise this right at any time up to and including the expiry date.
 
-### Excersise 3- Put-call parity 
+### Exercise 3- Put-call parity 
 
 For a European call and put on the same non-dividend-paying share, with the same strike price and expiry date, put-call parity is 
 
