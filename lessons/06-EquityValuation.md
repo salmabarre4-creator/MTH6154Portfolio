@@ -12,7 +12,7 @@ Taking logs turns the product of accumulation factors into a sum. This makes the
 
 ## 5.1 Shares 
 
-A share represents part ownership of a company. An investor can earn a return through dividends and changes in the share price. If a share is bought for $$S_0$$, sold for $$S_1$$ and pays a dividend $$D$$ during the holiday period, the return is:
+A share represents part ownership of a company. An investor can earn a return through dividends and changes in the share price. If a share is bought for $$S_0$$, sold for $$S_1$$ and pays a dividend $$D$$ during the holding period, the return is:
 
 $$R=\frac{S_1-S_0+D}{S_0}$$
 
@@ -26,7 +26,7 @@ A **call option** gives the buyer the right to buy a share at the strike price $
 
 | option | buyer’s payoff at expiry | when it pays out |
 |- - -|- - -|- - -|
-| call | $\max(S_T-K,0)$$ | $$S_T>K$$ |
+| call | $\max(S_T-K,0)$  | $$S_T>K$$ |
 | Put | $$\max(K-S_T,0)$$ | $$S_T<K$$ |
 
 Ignoring interest on the premium, profit equals payoff minus the premium paid. 
@@ -69,15 +69,15 @@ A European call option gives the holder the right to buy the underlying asset at
 
 **c) American put option:**
 
-An American put option gives the holder they right to sell the underlying asset at the strike price. The holder can Excersise this right at any time up to and including the expiry date.
+An American put option gives the holder the right to sell the underlying asset at the strike price. The holder can exercise this right at any time up to and including the expiry date.
 
 ### Excersise 3- Put-call parity 
 
 For a European call and put on the same non-dividend-paying share, with the same strike price and expiry date, put-call parity is 
 
-$$C_0+Ke^{-rT} = P_0+_0$$
+$$C_0+Ke^{-rT} = P_0+S_0$$
 
-Here, $$C_0$$ and $$P_0$$ are today’s call and put prices, $$s_0$$ is today’s share price, $$K$$ is the strike price, $$r$$ is the Continously compounded risk-free interest rate, and $$T$$ is the time to expiry in years.
+Here, $$C_0$$ and $$P_0$$ are today’s call and put prices, $$s_0$$ is today’s share price, $$K$$ is the strike price, $$r$$ is the continuously compounded risk-free interest rate, and $$T$$ is the time to expiry in years.
 
 The term $$Ke^{-rT}$$ is the present value of paying $$K$$ at expiry. Both sides have the same value at expiry, $$\max(S_T,K)$$, so they must cost the same today.
 
@@ -88,4 +88,4 @@ The term $$Ke^{-rT}$$ is the present value of paying $$K$$ at expiry. Both sides
 
 The calculator uses the constant-growth dividend discount model to estimate the value of a share. Change the most recent dividend, required return or dividend growth rate in cells B3-B5 to see how the estimated price changes. 
 
-The comparison table shows that, with a £2.00 most recent dived and an 8% required return, increasing dividend growth from 2% to 4% raises the estimated share price from £34.00 to £52.00. The model required the growth rate to be below the required return. 
+The comparison table shows that, with a £2.00 most recent dividend and an 8% required return, increasing dividend growth from 2% to 4% raises the estimated share price from £34.00 to £52.00. The model requires the growth rate to be below the required return. 
