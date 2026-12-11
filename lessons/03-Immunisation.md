@@ -100,7 +100,7 @@ The general formulas are:
 
 **Present value:**
 
-$$V=1000e^{-0.04(3)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
+$$V=1000e^{-0.004(3)}+500e^{-0.004(3)}\approx \text{£}1{,}366.58$$
 
 **Duration:**
 
@@ -144,7 +144,7 @@ All amounts are in £ millions. The rate is $r=0.07$, compounded continuously. T
 
 $V_A=V_L$
 
-$Pe^{-0.07{25}}+Q=20e^{0.07(10)}+40e^{-0.07(15)}\approx 23.9292$
+$Pe^{-0.07{25}}+Q=20e^{-0.07(10)}+40e^{-0.07(15)}\approx 23.9292$
 
 The cash $Q$ is already held today, so it present value is $Q$.
 
